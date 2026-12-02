@@ -1,4 +1,4 @@
-# Python Code Editor
+xcvbnm,# Python Code Editor
 
 A lightweight desktop-based Python IDE built using Python and Tkinter. The application provides an intuitive environment for writing, editing, saving, and executing Python programs while offering syntax highlighting, live syntax checking, integrated output display, keyboard shortcuts, and file management.
 
